@@ -27,7 +27,7 @@ lazy_static = "=1.5.1"
 
 # For examples
 clap = { version = "=4.6.10", features = ["derive"] }
-bytesize = "=2.7.0"
+bytesize = "=2.7.1"
 
 [[bench]]
 name = "walk_benchmark"
